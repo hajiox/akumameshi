@@ -26,6 +26,18 @@ export function PurchaseSection() {
           </h2>
         </div>
 
+        <a
+          href="https://www.aizubrandhall.com/view/item/000000000017"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-shop-position="purchase"
+          className="mx-auto mb-8 flex w-full max-w-xl flex-col items-center gap-1 rounded-xl bg-[#00634c] px-4 py-4 text-center text-white shadow-sm transition-colors hover:bg-[#004d3b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00634c]"
+        >
+          <span className="text-lg font-bold">公式オンラインショップ <span aria-hidden="true">↗</span></span>
+          <span className="text-sm">悪魔のBUTAめし（単品・送料別）</span>
+        </a>
+
+        <h3 className="mb-4 text-center font-bold text-gray-900">2個セットはこちら</h3>
         {/* Purchase Buttons */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto items-stretch">
           {/* Yahoo */}

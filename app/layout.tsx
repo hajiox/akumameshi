@@ -88,7 +88,7 @@ export default function RootLayout({
         <MetaPixel />
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
-      </body>
+      <script src="/official-shop.js" defer /></body>
     </html>
   )
 }
